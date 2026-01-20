@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8">
+        <title>Phở Nhà</title>
+    </head>
+    <style>
+            *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            body{
+                background-color: #ffffff;
+                color: #333;
+            }
+            .container{
+                width: 1000px;
+                max-width: 90%;
+                margin: auto;
+            }
+            header{
+                background-color: #c0392b;
+                color: white;
+            }
+            .header-content{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 16px 0;
+            }
+            .logo{
+                font-size: 22px;
+                font-weight: bold;
+            }
+            nav a{
+                color: white;
+                text-decoration: none;
+                margin-left: 20px;
+                font-size: 14px;
+            }
+            .hero{
+                padding: 50px 0;
+            }
+            .hero-content{
+                display: flex;
+                align-items: center;
+                gap: 50px;
+            }
+            .hero-text{
+                flex: 1;
+            }
+            .hero-text h2{
+                font-size: 28px;
+                margin-bottom: 16px;
+            }
+            .hero-text p{
+                font-size: 14px;
+                line-height: 1.6;
+            }
+            .hero-image{
+                flex: 1;
+            }
+            .hero-image img{
+                width: 100%;
+                border-radius: 6px;
+            }
+            .menu{
+                background-color: #fff7f0;
+                padding: 40px 0;
+            }
+            .menu-title{
+                text-align: center;
+                color: #c0392b;
+                margin-bottom: 30px;
+                font-size: 22px;
+            }
+            .menu-list{
+                display: flex;
+                justify-content: space-between;
+                gap: 20px;
+            }
+            .menu-item{
+                background-color: white;
+                border-radius: 6px;
+                overflow: hidden;
+                text-align: center;
+                width: 32%;
+            }
+            .menu-item img{
+                width: 100%;
+                height: 180px;
+                object-fit: cover;
+            }
+            .menu-item h3{
+                margin: 12px 0 6px;
+                font-size: 16px;
+            }
+            .price{
+                color: #c0392b;
+                font-weight: bold;
+                margin-bottom: 14px;
+            }
+            footer{
+                background-color: #333;
+                color: #ddd;
+                text-align: center;
+                padding: 14px;
+                font-size: 13px;
+            }
+        </style>
+    <body>
+        <header>
+            <div class="container header-content">
+                <div class="logo">PHỞ NHÀ</div>
+                <nav>
+                    <a href="#">Trang chủ</a>
+                    <a href="#">Thực đơn</a>
+                    <a href="#">Liên hệ</a>
+                </nav>
+            </div>
+        </header>
+        <section class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h2>Phở Ngon - Chuẩn Vị Hà Nội</h2>
+                    <p>
+                        Nước dùng hầm từ xương bò tươi trong 10 tiếng<br>
+                        Thịt bò mềm, bánh phở dai ngon<br>
+                        Mở cửa từ 6h sáng mỗi ngày
+                    </p>
+                </div>
+                <div class="hero-image">
+                    <img src="./Bát phở.png" alt="Phở Hà Nội">
+                </div>
+            </div>
+        </section>
+        <section class="menu">
+            <h2 class="menu-title">Thực Đơn</h2>
+            <div class="container menu-list">
+                <div class="menu-item">
+                    <img src="./Phở bò.png" alt="Phở Bò Tái">
+                    <h3>Phở Bò Tái</h3>
+                    <div class="price">55.000đ</div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="./Phở gà.png" alt="Phở Gà">
+                    <h3>Phở Gà</h3>
+                    <div class="price">50.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="./Phở đặc biệt.png" alt="Phở Đặc Biệt">
+                    <h3>Phở Đặc Biệt</h3>
+                    <div class="price">68.000đ</div>
+                </div>
+            </div>
+        </section>
+        <footer>
+            <p>Quán Phở Nhà • 123 Đường Giải Phóng, Hà Nội • 0904 123 456</p>
+        </footer>
+    </body>
+</html>
